@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tactile-wheel-sim"
+version = "0.1.0"
+description = "MuJoCo simulation of the tactile tread ball (TPU / silicone skin, still camera)"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "mujoco>=3.1"]
+
+[project.optional-dependencies]
+gym = ["gymnasium>=0.29"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["tactile_wheel_sim"]

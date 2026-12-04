@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: tactile-wheel-sim
+Version: 0.1.0
+Summary: MuJoCo simulation of the tactile tread ball (TPU / silicone skin, still camera)
+Requires-Python: >=3.9
+Requires-Dist: numpy>=1.22
+Requires-Dist: scipy>=1.8
+Requires-Dist: mujoco>=3.1
+Provides-Extra: gym
+Requires-Dist: gymnasium>=0.29; extra == "gym"
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"

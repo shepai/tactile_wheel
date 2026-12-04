@@ -152,6 +152,12 @@ A 3D-printed alternative to the cast silicone ball, with marker dots inside for 
 
 ---
 
+## 5. MuJoCo simulation (`sim/`)
+
+`sim/` is a MuJoCo model of this wheel. The skin has the TPU ball's thickness (or the cast ball's), with TPU or silicone material properties. It has one skin node per painted marker and a still fisheye camera at the centre. It includes an X/Z rig scene that rolls the wheel over the [3D-textures](https://github.com/shepai/3D-textures) blocks, and a rover scene on procedural terrains, with Gymnasium tasks and dataset scripts. See [`sim/README.md`](sim/README.md).
+
+---
+
 ## Measure before printing
 
 These were taken from a photo and descriptions, so check them on the real gearbox:
